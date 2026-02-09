@@ -1,0 +1,206 @@
+/*Reset*/
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+/*Estilo Generales*/
+body{
+font-family: 'Poppins', sans-serif;
+background-color: #f7f3e9; /* beige claro */
+color: #333;
+line-height: 1.6;
+}
+
+h1, h2{
+font-family: 'Zen Kaku Gothic New', sans-serif;
+letter-spacing: 1px;
+color: #b71c1c;
+}
+
+h2{
+margin-bottom: 20px;
+}
+
+h2:hover{
+color: #d32f2f;
+}
+
+/*Header*/
+.header{
+position: sticky;
+top: 0;
+z-index: 1000;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 40px;
+background-color: #ffffff;
+border-bottom: 2px solid #e0e0e0;
+}
+
+.logo{
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.logo img{
+width: 55px;
+border-radius: 50%;
+}
+
+.menu{
+list-style: none;
+display: flex;
+gap: 25px;
+}
+
+.menu a{
+text-decoration: none;
+color: #333;
+font-weight: 500;
+}
+
+.menu a:hover{
+color: #b71c1c;
+}
+
+/*Class hero */
+.hero{
+min-height: 60vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 60px 20px;
+background-color: #fff3e0;
+}
+.hero p{
+max-width: 600px;
+font-size: 1.1rem;
+}
+
+/*Sections*/
+section{
+max-width: 1200px;
+margin: auto;
+}
+
+.sobre, .galeria, .discografia, .conciertos, .contacto{
+padding: 60px 20px;
+}
+
+.columnas{
+column-count: 2;
+column-gap: 40px;
+}
+
+/* Grid ordenado*/
+.grid-galeria{
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.grid-galeria img{
+width: 100%;
+height: 100%;
+aspect-ratio: 1 / 1;
+object-fit: cover;
+display: block;
+
+border-radius: 12px;
+border: 2px solid #e0e0e0;
+}
+
+.grid-galeria img:hover{
+border-color: #b71c1c;
+}
+
+/*Disposicion de audio y video */
+audio, video{
+width: 100%;
+max-width: 600px;
+display: block;
+margin: 20px auto;
+}
+
+/*Formulario*/
+form{
+max-width: 500px;
+margin: auto;
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+input, button{
+padding: 10px;
+border-radius: 6px;
+border: 1px solid #ccc;
+font-size: 0.95rem;
+}
+
+button{
+background-color: #b71c1c;
+color: #fff;
+border: none;
+cursor: pointer;
+}
+
+button:hover{
+background-color: #d32f2f;
+}
+
+/*Footer*/
+.footer{
+padding: 30px 20px;
+text-align: center;
+background-color: #eeeeee;
+color: #333;
+}
+
+.footer a{
+color: #b71c1c;
+text-decoration: none;
+}
+
+.footer a:hover{
+text-decoration: underline;
+}
+
+/*Parte responsiva de la pagina web*/
+@media (max-width: 600px){
+    .header{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .columnas{
+        column-count: 1;
+    }
+
+    .grid-galeria{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px){
+    .grid-galeria{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 901px){
+    .grid-galeria{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
